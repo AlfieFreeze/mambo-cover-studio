@@ -1,0 +1,8 @@
+# 目录相对于本文件。所有推理均在本地完成。
+voice: mambo
+separation: htdemucs
+sample_rate: 44100
+inbox_extensions: [.mp3, .wav, .flac, .m4a, .ogg, .opus, .aac, .aiff, .wma]
+exports: [flac, mp3]
+mp3_kbps: 320
+peak_dbfs: -1.75

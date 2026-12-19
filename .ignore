@@ -1,0 +1,16 @@
+# Keep workspace-wide searches focused on the studio, inbox and current releases.
+/01_library/
+/03_stems/
+/04_projects/
+/08_tools/
+/09_cache/
+/10_logs/
+/11_reports/
+/99_archive/
+/database.sqlite*
+__pycache__/
+*.pt
+*.pth
+*.bin
+*.th
+*.index

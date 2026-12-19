@@ -1,0 +1,11 @@
+{
+ "separation/955717e8-8726e21a.th": "8726e21a993978c7ba086d3872e7608d7d5bfca646ca4aca459ffda844faa8b4",
+ "shared/hubert_base/config.json": "0346950779dfb7f9316fa74ed846e2b8a22a08eedfdc5387b73f327cb1a4a7cf",
+ "shared/hubert_base/preprocessor_config.json": "7c1976a680fb7acc757cd36fb08eef878fa36c70b4c9d2d595df9c608bbbbf0e",
+ "shared/hubert_base/pytorch_model.bin": "cc8c20f4b90a520757260197a3ff2505705a7adbd20ad9eeaa4e1a9b38442ef5",
+ "pitch/rmvpe.pt": "6d62215f4306e3ca278246188607209f09af3dc77ed4232efdd069798c4ec193",
+ "voices/mambo/chaye741/model.pth": "f3707958b534264b00f8867e0f91bce5f4dbfd02c42267bea9e0c57affee6c62",
+ "voices/mambo/chaye741/model.index": "3b8772d0d21efe8b27a99d093014e21b874479d725b06f3b987ab1fb1aac7a5f",
+ "voices/mambo/mrzky/model.index": "768f6ad290976e8eb0a95062e22e98821e124fb951324860f469c9007d57aabb",
+ "voices/mambo/mrzky/model.pth": "89af096a0b871e9a4fb8013602d8f723211394104094d4af09d7398b821bfe88"
+}
